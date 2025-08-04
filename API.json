@@ -1,0 +1,56 @@
+{
+    "Udemy": [
+        "https://session.anabiatools.com/Udemy/Udemy.php",
+        "https://session.khantoolsprovider.com/Udemy/Udemy.php",
+        "https://session.nomangraphics.com/Udemy/Udemy.php"
+    ],
+    "Coursera": [
+        "https://session.anabiatools.com/Coursera/Coursera.php",
+        "https://session.khantoolsprovider.com/Coursera/Coursera.php",
+        "https://session.nomangraphics.com/Coursera/Coursera.php"
+    ],
+    "Skillshare": [
+        "https://session.khantoolsprovider.com/SkillShare/SkillShare.php",
+        "https://session.anabiatools.com/SkillShare/SkillShare.php",
+        "https://session.nomangraphics.com/SkillShare/SkillShare.php"
+    ],
+    "Netflix": [
+        "https://session.anabiatools.com/Netflix/Netflix.php"
+    ],
+    "ChatGPT": [
+        "https://session.anabiatools.com/ChatGPT/ChatGPT.php"
+    ],
+    "Blackbox-Ai": [
+        "https://session.khantoolsprovider.com/Blackbox Ai/Blackbox Ai.php"
+    ],
+    "MotionArray": [
+        "https://session.khantoolsprovider.com/Motion Array/Motion Array.php"
+    ],
+    "Renderforest": [
+        "https://session.khantoolsprovider.com/Render Forest/Render Forest.php"
+    ],
+    "Envato": [
+        "https://session.anabiatools.com/Envato/Envato.php",
+        "https://session.khantoolsprovider.com/Envato Elements/Envato Elements.php"
+    ],
+    "Leonardo": [
+        "https://session.khantoolsprovider.com/Leonardo ai/Leonardo ai.php"
+    ],
+    "Canva": [
+        "https://session.khantoolsprovider.com/Canva/Canva.php"
+    ],
+    "You": [
+        "https://session.nomangraphics.com/You/You.php",
+        "https://session.khantoolsprovider.com/You/You.php"
+    ],
+    "BypassGPT": [
+        "https://session.khantoolsprovider.com/BypassGPT/BypassGPT.php",
+        "https://session.nomangraphics.com/BypassGPT/BypassGPT.php"
+    ],
+    "Capcut": [
+        "https://session.anabiatools.com/Capcut/Capcut.php",
+        "https://session.khantoolsprovider.com/Capcut/Capcut.php",
+        "https://session.nomangraphics.com/Capcut/Capcut.php"
+    ]
+
+}
